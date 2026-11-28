@@ -1,0 +1,1418 @@
+
+
+
+
+
+Tracing Clock scan_clk
+Warning: Pin D8_ClkDiv_TX/U22/Y is a reconvergence pins in Clock scan_clk
+Warning: Pin D7_ClkDiv_RX/U22/Y is a reconvergence pins in Clock scan_clk
+Warning: Pin U42/Y is a reconvergence pins in Clock scan_clk
+Warning: Pin U41/Y is a reconvergence pins in Clock scan_clk
+Warning: Pin U44/Y is a reconvergence pins in Clock scan_clk
+
+****** Clock Tree (scan_clk) Structure
+Nr. Subtrees                   : 11
+Nr. Sinks                      : 368
+Nr.          Rising  Sync Pins : 368
+Nr. Inverter Rising  Sync Pins : 0
+Nr.          Falling Sync Pins : 0
+Nr. Inverter Falling Sync Pins : 0
+
+** Leaf Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+SDFFRQX2M (CK)                          358
+SDFFRX2M (CK)                           1
+SDFFRQX4M (CK)                          3
+SDFFRX1M (CK)                           2
+SDFFSQX2M (CK)                          4
+-----------------------------------------------
+
+
+
+
+** Gate Component Input Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+MX2X6M (B)                              1
+MX2X2M (A)                              5
+SDFFRQX2M (CK)                          2
+TLATNCAX4M (CK)                         1
+MX2X2M (B)                              6
+-----------------------------------------------
+
+
+
+** Subtree Detail
+*DEPTH 0 Input_Pin: (EMPTY) Output_Pin: (scan_clk) Cell: (EMPTY) Net: (scan_clk) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 4
+*DEPTH 1 Input_Pin: (U40/B) Output_Pin: (U40/Y) Cell: (MX2X6M) Net: (CLK_M_REF) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 272
+          Nr. of     Rising  Sync Pins  : 272
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 2
+*DEPTH 2 Input_Pin: (U44/B) Output_Pin: (U44/Y) Cell: (MX2X2M) Net: (ALU_CLK_M) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 9
+          Nr. of     Rising  Sync Pins  : 9
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (D10_CLK_GATE/U0/CK) Output_Pin: (D10_CLK_GATE/U0/ECK) Cell: (TLATNCAX4M) Net: (GATED_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 3 Input_Pin: (U44/A) Output_Pin: (U44/Y) Cell: (MX2X2M) Net: (ALU_CLK_M) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 9
+          Nr. of     Rising  Sync Pins  : 9
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 1 Input_Pin: (U41/B) Output_Pin: (U41/Y) Cell: (MX2X2M) Net: (TX_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 39
+          Nr. of     Rising  Sync Pins  : 39
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 1 Input_Pin: (U42/B) Output_Pin: (U42/Y) Cell: (MX2X2M) Net: (RX_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 30
+          Nr. of     Rising  Sync Pins  : 30
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 1 Input_Pin: (U43/B) Output_Pin: (U43/Y) Cell: (MX2X2M) Net: (CLK_M_UART) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 18
+          Nr. of     Rising  Sync Pins  : 18
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 4
+*DEPTH 2 Input_Pin: (D7_ClkDiv_RX/out_clk_temp_reg/CK) Output_Pin: (D7_ClkDiv_RX/out_clk_temp_reg/Q) Cell: (SDFFRQX2M) Net: (n14) NO-INV
+          Nr. of Exclude Pins           : 2
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 3 Input_Pin: (D7_ClkDiv_RX/U22/B) Output_Pin: (D7_ClkDiv_RX/U22/Y) Cell: (MX2X2M) Net: (RX_CLK_F) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 4 Input_Pin: (U42/A) Output_Pin: (U42/Y) Cell: (MX2X2M) Net: (RX_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 30
+          Nr. of     Rising  Sync Pins  : 30
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (D7_ClkDiv_RX/U22/A) Output_Pin: (D7_ClkDiv_RX/U22/Y) Cell: (MX2X2M) Net: (RX_CLK_F) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 3 Input_Pin: (U42/A) Output_Pin: (U42/Y) Cell: (MX2X2M) Net: (RX_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 30
+          Nr. of     Rising  Sync Pins  : 30
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (D8_ClkDiv_TX/out_clk_temp_reg/CK) Output_Pin: (D8_ClkDiv_TX/out_clk_temp_reg/Q) Cell: (SDFFRQX2M) Net: (n13) NO-INV
+          Nr. of Exclude Pins           : 2
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 3 Input_Pin: (D8_ClkDiv_TX/U22/B) Output_Pin: (D8_ClkDiv_TX/U22/Y) Cell: (MX2X2M) Net: (TX_CLK_F) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 4 Input_Pin: (U41/A) Output_Pin: (U41/Y) Cell: (MX2X2M) Net: (TX_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 39
+          Nr. of     Rising  Sync Pins  : 39
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (D8_ClkDiv_TX/U22/A) Output_Pin: (D8_ClkDiv_TX/U22/Y) Cell: (MX2X2M) Net: (TX_CLK_F) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 3 Input_Pin: (U41/A) Output_Pin: (U41/Y) Cell: (MX2X2M) Net: (TX_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 39
+          Nr. of     Rising  Sync Pins  : 39
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+***********************************************************
+
+****** Pre CTS Detail Structure for clock scan_clk
+*DEPTH 0: scan_clk
+ *DEPTH 1: U40(B->Y)
+  (Sync)D0_RST_SYNC_REF_CLK/sync_flop_reg[1]/CK
+  (Sync)D0_RST_SYNC_REF_CLK/sync_flop_reg[0]/CK
+  (Sync)D2_SYS_CTRL/addr_reg_reg[0]/CK
+  (Sync)D2_SYS_CTRL/CLK_EN_reg/CK
+  (Sync)D2_SYS_CTRL/addr_reg_reg[3]/CK
+  (Sync)D2_SYS_CTRL/addr_reg_reg[2]/CK
+  (Sync)D2_SYS_CTRL/addr_reg_reg[1]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[7]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[6]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[5]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[4]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[3]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[2]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[1]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[0]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[7]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[6]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[5]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[4]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[3]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[2]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[1]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[0]/CK
+  (Sync)D2_SYS_CTRL/RdEn_reg/CK
+  (Sync)D2_SYS_CTRL/W_INC_reg/CK
+  (Sync)D2_SYS_CTRL/WrEn_reg/CK
+  (Sync)D2_SYS_CTRL/Enable_reg/CK
+  (Sync)D2_SYS_CTRL/Address_reg[3]/CK
+  (Sync)D2_SYS_CTRL/ALU_FUN_reg[1]/CK
+  (Sync)D2_SYS_CTRL/Address_reg[2]/CK
+  (Sync)D2_SYS_CTRL/current_state_reg[2]/CK
+  (Sync)D2_SYS_CTRL/Address_reg[0]/CK
+  (Sync)D2_SYS_CTRL/Address_reg[1]/CK
+  (Sync)D2_SYS_CTRL/ALU_FUN_reg[3]/CK
+  (Sync)D2_SYS_CTRL/current_state_reg[3]/CK
+  (Sync)D2_SYS_CTRL/current_state_reg[0]/CK
+  (Sync)D2_SYS_CTRL/current_state_reg[1]/CK
+  (Sync)D2_SYS_CTRL/ALU_FUN_reg[0]/CK
+  (Sync)D2_SYS_CTRL/ALU_FUN_reg[2]/CK
+  (Sync)D3_RDATA_SYNC/pulse_flop_reg/CK
+  (Sync)D3_RDATA_SYNC/sync_stages_reg[1]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[7]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[3]/CK
+  (Sync)D3_RDATA_SYNC/enable_pulse_reg/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[4]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[6]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[5]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[2]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[1]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[0]/CK
+  (Sync)D3_RDATA_SYNC/sync_stages_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/wbin_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/wbin_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_Addr_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/wbin_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/wbin_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/FULL_reg/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_Addr_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_Addr_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_ptr_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_ptr_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_ptr_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_ptr_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_FLOP_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_FLOP_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_FLOP_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_FLOP_reg[0]/CK
+  (Sync)D9_Register_File/RdData_reg[7]/CK
+  (Sync)D9_Register_File/RdData_reg[6]/CK
+  (Sync)D9_Register_File/RdData_reg[5]/CK
+  (Sync)D9_Register_File/RdData_reg[4]/CK
+  (Sync)D9_Register_File/RdData_reg[3]/CK
+  (Sync)D9_Register_File/RdData_reg[2]/CK
+  (Sync)D9_Register_File/RdData_reg[1]/CK
+  (Sync)D9_Register_File/RdData_reg[0]/CK
+  (Sync)D9_Register_File/register_reg[15][7]/CK
+  (Sync)D9_Register_File/register_reg[15][6]/CK
+  (Sync)D9_Register_File/register_reg[15][5]/CK
+  (Sync)D9_Register_File/register_reg[15][4]/CK
+  (Sync)D9_Register_File/register_reg[15][3]/CK
+  (Sync)D9_Register_File/register_reg[15][2]/CK
+  (Sync)D9_Register_File/register_reg[15][1]/CK
+  (Sync)D9_Register_File/register_reg[15][0]/CK
+  (Sync)D9_Register_File/register_reg[13][7]/CK
+  (Sync)D9_Register_File/register_reg[13][6]/CK
+  (Sync)D9_Register_File/register_reg[13][5]/CK
+  (Sync)D9_Register_File/register_reg[13][4]/CK
+  (Sync)D9_Register_File/register_reg[13][3]/CK
+  (Sync)D9_Register_File/register_reg[13][2]/CK
+  (Sync)D9_Register_File/register_reg[13][1]/CK
+  (Sync)D9_Register_File/register_reg[13][0]/CK
+  (Sync)D9_Register_File/register_reg[11][7]/CK
+  (Sync)D9_Register_File/register_reg[11][6]/CK
+  (Sync)D9_Register_File/register_reg[11][5]/CK
+  (Sync)D9_Register_File/register_reg[11][4]/CK
+  (Sync)D9_Register_File/register_reg[11][3]/CK
+  (Sync)D9_Register_File/register_reg[11][2]/CK
+  (Sync)D9_Register_File/register_reg[11][1]/CK
+  (Sync)D9_Register_File/register_reg[11][0]/CK
+  (Sync)D9_Register_File/register_reg[9][7]/CK
+  (Sync)D9_Register_File/register_reg[9][6]/CK
+  (Sync)D9_Register_File/register_reg[9][5]/CK
+  (Sync)D9_Register_File/register_reg[9][4]/CK
+  (Sync)D9_Register_File/register_reg[9][3]/CK
+  (Sync)D9_Register_File/register_reg[9][2]/CK
+  (Sync)D9_Register_File/register_reg[9][1]/CK
+  (Sync)D9_Register_File/register_reg[9][0]/CK
+  (Sync)D9_Register_File/register_reg[7][7]/CK
+  (Sync)D9_Register_File/register_reg[7][6]/CK
+  (Sync)D9_Register_File/register_reg[7][5]/CK
+  (Sync)D9_Register_File/register_reg[7][4]/CK
+  (Sync)D9_Register_File/register_reg[7][3]/CK
+  (Sync)D9_Register_File/register_reg[7][2]/CK
+  (Sync)D9_Register_File/register_reg[7][1]/CK
+  (Sync)D9_Register_File/register_reg[7][0]/CK
+  (Sync)D9_Register_File/register_reg[5][7]/CK
+  (Sync)D9_Register_File/register_reg[5][6]/CK
+  (Sync)D9_Register_File/register_reg[5][5]/CK
+  (Sync)D9_Register_File/register_reg[5][4]/CK
+  (Sync)D9_Register_File/register_reg[5][3]/CK
+  (Sync)D9_Register_File/register_reg[5][2]/CK
+  (Sync)D9_Register_File/register_reg[5][1]/CK
+  (Sync)D9_Register_File/register_reg[5][0]/CK
+  (Sync)D9_Register_File/register_reg[14][7]/CK
+  (Sync)D9_Register_File/register_reg[14][6]/CK
+  (Sync)D9_Register_File/register_reg[14][5]/CK
+  (Sync)D9_Register_File/register_reg[14][4]/CK
+  (Sync)D9_Register_File/register_reg[14][3]/CK
+  (Sync)D9_Register_File/register_reg[14][2]/CK
+  (Sync)D9_Register_File/register_reg[14][1]/CK
+  (Sync)D9_Register_File/register_reg[14][0]/CK
+  (Sync)D9_Register_File/register_reg[12][7]/CK
+  (Sync)D9_Register_File/register_reg[12][6]/CK
+  (Sync)D9_Register_File/register_reg[12][5]/CK
+  (Sync)D9_Register_File/register_reg[12][4]/CK
+  (Sync)D9_Register_File/register_reg[12][3]/CK
+  (Sync)D9_Register_File/register_reg[12][2]/CK
+  (Sync)D9_Register_File/register_reg[12][1]/CK
+  (Sync)D9_Register_File/register_reg[12][0]/CK
+  (Sync)D9_Register_File/register_reg[10][7]/CK
+  (Sync)D9_Register_File/register_reg[10][6]/CK
+  (Sync)D9_Register_File/register_reg[10][5]/CK
+  (Sync)D9_Register_File/register_reg[10][4]/CK
+  (Sync)D9_Register_File/register_reg[10][3]/CK
+  (Sync)D9_Register_File/register_reg[10][2]/CK
+  (Sync)D9_Register_File/register_reg[10][1]/CK
+  (Sync)D9_Register_File/register_reg[10][0]/CK
+  (Sync)D9_Register_File/register_reg[8][7]/CK
+  (Sync)D9_Register_File/register_reg[8][6]/CK
+  (Sync)D9_Register_File/register_reg[8][5]/CK
+  (Sync)D9_Register_File/register_reg[8][4]/CK
+  (Sync)D9_Register_File/register_reg[8][3]/CK
+  (Sync)D9_Register_File/register_reg[8][2]/CK
+  (Sync)D9_Register_File/register_reg[8][1]/CK
+  (Sync)D9_Register_File/register_reg[8][0]/CK
+  (Sync)D9_Register_File/register_reg[6][7]/CK
+  (Sync)D9_Register_File/register_reg[6][6]/CK
+  (Sync)D9_Register_File/register_reg[6][5]/CK
+  (Sync)D9_Register_File/register_reg[6][4]/CK
+  (Sync)D9_Register_File/register_reg[6][3]/CK
+  (Sync)D9_Register_File/register_reg[6][2]/CK
+  (Sync)D9_Register_File/register_reg[6][1]/CK
+  (Sync)D9_Register_File/register_reg[6][0]/CK
+  (Sync)D9_Register_File/register_reg[4][7]/CK
+  (Sync)D9_Register_File/register_reg[4][6]/CK
+  (Sync)D9_Register_File/register_reg[4][5]/CK
+  (Sync)D9_Register_File/register_reg[4][4]/CK
+  (Sync)D9_Register_File/register_reg[4][3]/CK
+  (Sync)D9_Register_File/register_reg[4][2]/CK
+  (Sync)D9_Register_File/register_reg[4][1]/CK
+  (Sync)D9_Register_File/register_reg[4][0]/CK
+  (Sync)D9_Register_File/register_reg[3][0]/CK
+  (Sync)D9_Register_File/RdData_Valid_reg/CK
+  (Sync)D9_Register_File/register_reg[3][1]/CK
+  (Sync)D9_Register_File/register_reg[3][5]/CK
+  (Sync)D9_Register_File/register_reg[3][7]/CK
+  (Sync)D9_Register_File/register_reg[3][3]/CK
+  (Sync)D9_Register_File/register_reg[3][6]/CK
+  (Sync)D9_Register_File/register_reg[3][2]/CK
+  (Sync)D9_Register_File/register_reg[3][4]/CK
+  (Sync)D9_Register_File/register_reg[2][1]/CK
+  (Sync)D9_Register_File/register_reg[2][0]/CK
+  (Sync)D9_Register_File/register_reg[0][0]/CK
+  (Sync)D9_Register_File/register_reg[0][1]/CK
+  (Sync)D9_Register_File/register_reg[0][2]/CK
+  (Sync)D9_Register_File/register_reg[2][2]/CK
+  (Sync)D9_Register_File/register_reg[0][3]/CK
+  (Sync)D9_Register_File/register_reg[2][4]/CK
+  (Sync)D9_Register_File/register_reg[2][3]/CK
+  (Sync)D9_Register_File/register_reg[2][7]/CK
+  (Sync)D9_Register_File/register_reg[2][6]/CK
+  (Sync)D9_Register_File/register_reg[2][5]/CK
+  (Sync)D9_Register_File/register_reg[0][4]/CK
+  (Sync)D9_Register_File/register_reg[0][5]/CK
+  (Sync)D9_Register_File/register_reg[0][7]/CK
+  (Sync)D9_Register_File/register_reg[0][6]/CK
+  (Sync)D9_Register_File/register_reg[1][7]/CK
+  (Sync)D9_Register_File/register_reg[1][6]/CK
+  (Sync)D9_Register_File/register_reg[1][5]/CK
+  (Sync)D9_Register_File/register_reg[1][4]/CK
+  (Sync)D9_Register_File/register_reg[1][1]/CK
+  (Sync)D9_Register_File/register_reg[1][0]/CK
+  (Sync)D9_Register_File/register_reg[1][2]/CK
+  (Sync)D9_Register_File/register_reg[1][3]/CK
+  *DEPTH 2: U44(B->Y)
+   (Sync)D11_ALU/ALU_OUT_reg[7]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[6]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[5]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[4]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[3]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[2]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[1]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[0]/CK
+   (Sync)D11_ALU/OUT_VALID_reg/CK
+  *DEPTH 2: D10_CLK_GATE/U0(CK->ECK)
+   *DEPTH 3: U44(A->Y)
+    (Sync)D11_ALU/ALU_OUT_reg[7]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[6]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[5]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[4]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[3]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[2]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[1]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[0]/CK
+    (Sync)D11_ALU/OUT_VALID_reg/CK
+ *DEPTH 1: U41(B->Y)
+  (Sync)D4_UART_TOP/UART_TX/DUT0/ser_data_reg/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[7]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[6]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[5]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[4]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[3]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[2]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[1]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[0]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/ser_done_reg/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[3]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[4]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[2]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[0]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[1]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[2]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[0]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[1]/CK
+  (Sync)D4_UART_TOP/UART_TX/DUT2/par_bit_reg/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[0]/CK
+  (Sync)D6_PULSE_GEN/lvl_d_reg/CK
+ *DEPTH 1: U42(B->Y)
+  (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[1]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[0]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[2]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT0/Data_valid_reg_inst/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT1/par_err_reg/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT2/strt_glitch_reg/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT3/stp_err_reg/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[0]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[5]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[1]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[4]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[7]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[3]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[6]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[2]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[4]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[6]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[0]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[1]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[2]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[3]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[0]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[2]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[5]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[1]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[3]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[4]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT6/sample_reg[1]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT6/sample_reg[0]/CK
+  (Sync)D4_UART_TOP/UART_RX/DUT6/sampled_bit_reg/CK
+ *DEPTH 1: U43(B->Y)
+  (Sync)D1_RST_SYNC_UART/sync_flop_reg[1]/CK
+  (Sync)D1_RST_SYNC_UART/sync_flop_reg[0]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[7]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[0]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[6]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[5]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[4]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[3]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[2]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[1]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[7]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[0]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[6]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[5]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[4]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[3]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[2]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[1]/CK
+  *DEPTH 2: D7_ClkDiv_RX/out_clk_temp_reg(CK->Q)
+   (Excl)D8_ClkDiv_TX/count_reg[0]/SI
+   (Excl)D7_ClkDiv_RX/U45/B
+   *DEPTH 3: D7_ClkDiv_RX/U22(B->Y)
+    *DEPTH 4: U42(A->Y)
+     (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT0/Data_valid_reg_inst/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT1/par_err_reg/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT2/strt_glitch_reg/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT3/stp_err_reg/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[5]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[4]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[7]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[3]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[6]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[4]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[6]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[3]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[5]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[3]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[4]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT6/sample_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT6/sample_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT6/sampled_bit_reg/CK
+  *DEPTH 2: D7_ClkDiv_RX/U22(A->Y)
+   *DEPTH 3: U42(A->Y)
+    (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT0/Data_valid_reg_inst/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT1/par_err_reg/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT2/strt_glitch_reg/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT3/stp_err_reg/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[5]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[4]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[7]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[3]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[6]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[4]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[6]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[3]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[5]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[3]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[4]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT6/sample_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT6/sample_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT6/sampled_bit_reg/CK
+  *DEPTH 2: D8_ClkDiv_TX/out_clk_temp_reg(CK->Q)
+   (Excl)D9_Register_File/RdData_Valid_reg/SI
+   (Excl)D8_ClkDiv_TX/U45/B
+   *DEPTH 3: D8_ClkDiv_TX/U22(B->Y)
+    *DEPTH 4: U41(A->Y)
+     (Sync)D4_UART_TOP/UART_TX/DUT0/ser_data_reg/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[7]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[6]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[5]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[4]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[3]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/ser_done_reg/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[3]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[4]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT2/par_bit_reg/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[3]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[0]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[3]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[2]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[1]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[0]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[2]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[1]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[0]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[2]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[1]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[3]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[2]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[1]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[0]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[3]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[2]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[1]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[0]/CK
+     (Sync)D6_PULSE_GEN/lvl_d_reg/CK
+  *DEPTH 2: D8_ClkDiv_TX/U22(A->Y)
+   *DEPTH 3: U41(A->Y)
+    (Sync)D4_UART_TOP/UART_TX/DUT0/ser_data_reg/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[7]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[6]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[5]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[4]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[3]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/ser_done_reg/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[3]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[4]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT2/par_bit_reg/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[3]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[0]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[3]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[2]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[1]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[0]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[2]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[1]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[0]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[2]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[1]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[3]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[2]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[1]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[0]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[3]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[2]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[1]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[0]/CK
+    (Sync)D6_PULSE_GEN/lvl_d_reg/CK
+
+
+
+
+
+Tracing Clock UART_CLK
+Pin U43/Y is a crossover pin in Clock scan_clk
+
+****** Clock Tree (UART_CLK) Structure
+Nr. Subtrees                   : 8
+Nr. Sinks                      : 87
+Nr.          Rising  Sync Pins : 87
+Nr. Inverter Rising  Sync Pins : 0
+Nr.          Falling Sync Pins : 0
+Nr. Inverter Falling Sync Pins : 0
+
+** Leaf Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+SDFFRX2M (CK)                           1
+SDFFRQX2M (CK)                          81
+SDFFRQX4M (CK)                          2
+SDFFRX1M (CK)                           2
+SDFFSQX2M (CK)                          1
+-----------------------------------------------
+
+
+
+
+** Gate Component Input Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+MX2X2M (A)                              5
+SDFFRQX2M (CK)                          2
+MX2X2M (B)                              2
+-----------------------------------------------
+
+
+
+** Subtree Detail
+*DEPTH 0 Input_Pin: (EMPTY) Output_Pin: (UART_CLK) Cell: (EMPTY) Net: (UART_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 1 Input_Pin: (U43/A) Output_Pin: (U43/Y) Cell: (MX2X2M) Net: (CLK_M_UART) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 18
+          Nr. of     Rising  Sync Pins  : 18
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 4
+*DEPTH 2 Input_Pin: (D7_ClkDiv_RX/out_clk_temp_reg/CK) Output_Pin: (D7_ClkDiv_RX/out_clk_temp_reg/Q) Cell: (SDFFRQX2M) Net: (n14) NO-INV
+          Nr. of Exclude Pins           : 2
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 3 Input_Pin: (D7_ClkDiv_RX/U22/B) Output_Pin: (D7_ClkDiv_RX/U22/Y) Cell: (MX2X2M) Net: (RX_CLK_F) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 4 Input_Pin: (U42/A) Output_Pin: (U42/Y) Cell: (MX2X2M) Net: (RX_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 30
+          Nr. of     Rising  Sync Pins  : 30
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (D7_ClkDiv_RX/U22/A) Output_Pin: (D7_ClkDiv_RX/U22/Y) Cell: (MX2X2M) Net: (RX_CLK_F) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 3 Input_Pin: (U42/A) Output_Pin: (U42/Y) Cell: (MX2X2M) Net: (RX_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 30
+          Nr. of     Rising  Sync Pins  : 30
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (D8_ClkDiv_TX/out_clk_temp_reg/CK) Output_Pin: (D8_ClkDiv_TX/out_clk_temp_reg/Q) Cell: (SDFFRQX2M) Net: (n13) NO-INV
+          Nr. of Exclude Pins           : 2
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 3 Input_Pin: (D8_ClkDiv_TX/U22/B) Output_Pin: (D8_ClkDiv_TX/U22/Y) Cell: (MX2X2M) Net: (TX_CLK_F) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 4 Input_Pin: (U41/A) Output_Pin: (U41/Y) Cell: (MX2X2M) Net: (TX_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 39
+          Nr. of     Rising  Sync Pins  : 39
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (D8_ClkDiv_TX/U22/A) Output_Pin: (D8_ClkDiv_TX/U22/Y) Cell: (MX2X2M) Net: (TX_CLK_F) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 3 Input_Pin: (U41/A) Output_Pin: (U41/Y) Cell: (MX2X2M) Net: (TX_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 39
+          Nr. of     Rising  Sync Pins  : 39
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+***********************************************************
+
+****** Pre CTS Detail Structure for clock UART_CLK
+*DEPTH 0: UART_CLK
+ *DEPTH 1: U43(A->Y)
+  (Sync)D1_RST_SYNC_UART/sync_flop_reg[1]/CK
+  (Sync)D1_RST_SYNC_UART/sync_flop_reg[0]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[7]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[0]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[6]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[5]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[4]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[3]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[2]/CK
+  (Sync)D7_ClkDiv_RX/count_reg[1]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[7]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[0]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[6]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[5]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[4]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[3]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[2]/CK
+  (Sync)D8_ClkDiv_TX/count_reg[1]/CK
+  *DEPTH 2: D7_ClkDiv_RX/out_clk_temp_reg(CK->Q)
+   (Excl)D8_ClkDiv_TX/count_reg[0]/SI
+   (Excl)D7_ClkDiv_RX/U45/B
+   *DEPTH 3: D7_ClkDiv_RX/U22(B->Y)
+    *DEPTH 4: U42(A->Y)
+     (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT0/Data_valid_reg_inst/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT1/par_err_reg/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT2/strt_glitch_reg/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT3/stp_err_reg/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[5]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[4]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[7]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[3]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[6]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[4]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[6]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[3]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[5]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[3]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[4]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT6/sample_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT6/sample_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_RX/DUT6/sampled_bit_reg/CK
+  *DEPTH 2: D7_ClkDiv_RX/U22(A->Y)
+   *DEPTH 3: U42(A->Y)
+    (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT0/current_state_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT0/Data_valid_reg_inst/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT1/par_err_reg/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT2/strt_glitch_reg/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT3/stp_err_reg/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[5]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[4]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[7]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[3]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[6]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT4/P_DATA_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[4]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[6]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/bit_cnt_reg[3]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[5]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[3]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT5/edge_cnt_reg[4]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT6/sample_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT6/sample_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_RX/DUT6/sampled_bit_reg/CK
+  *DEPTH 2: D8_ClkDiv_TX/out_clk_temp_reg(CK->Q)
+   (Excl)D9_Register_File/RdData_Valid_reg/SI
+   (Excl)D8_ClkDiv_TX/U45/B
+   *DEPTH 3: D8_ClkDiv_TX/U22(B->Y)
+    *DEPTH 4: U41(A->Y)
+     (Sync)D4_UART_TOP/UART_TX/DUT0/ser_data_reg/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[7]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[6]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[5]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[4]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[3]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/ser_done_reg/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[3]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[4]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[2]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[0]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[1]/CK
+     (Sync)D4_UART_TOP/UART_TX/DUT2/par_bit_reg/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[3]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[0]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[3]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[2]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[1]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[0]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[2]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[1]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[0]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[2]/CK
+     (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[1]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[3]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[2]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[1]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[0]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[3]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[2]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[1]/CK
+     (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[0]/CK
+     (Sync)D6_PULSE_GEN/lvl_d_reg/CK
+  *DEPTH 2: D8_ClkDiv_TX/U22(A->Y)
+   *DEPTH 3: U41(A->Y)
+    (Sync)D4_UART_TOP/UART_TX/DUT0/ser_data_reg/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[7]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[6]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[5]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[4]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[3]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/temp_data_reg_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/ser_done_reg/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[3]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[4]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT0/i_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[2]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[0]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT1/current_state_reg[1]/CK
+    (Sync)D4_UART_TOP/UART_TX/DUT2/par_bit_reg/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[3]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[0]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[3]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[2]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_ptr_reg[1]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[0]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[2]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/rbin_reg[1]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[0]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[2]/CK
+    (Sync)D5_ASYNC_FIFO/DUT2/R_Addr_reg[1]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[3]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[2]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[1]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_reg[0]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[3]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[2]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[1]/CK
+    (Sync)D5_ASYNC_FIFO/DUT3/SYNC_FLOP_reg[0]/CK
+    (Sync)D6_PULSE_GEN/lvl_d_reg/CK
+
+
+
+
+
+Tracing Clock REF_CLK
+Pin U40/Y is a crossover pin in Clock scan_clk
+
+****** Clock Tree (REF_CLK) Structure
+Nr. Subtrees                   : 4
+Nr. Sinks                      : 281
+Nr.          Rising  Sync Pins : 281
+Nr. Inverter Rising  Sync Pins : 0
+Nr.          Falling Sync Pins : 0
+Nr. Inverter Falling Sync Pins : 0
+
+** Leaf Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+SDFFRQX2M (CK)                          277
+SDFFRQX4M (CK)                          1
+SDFFSQX2M (CK)                          3
+-----------------------------------------------
+
+
+
+
+** Gate Component Input Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+MX2X2M (A)                              1
+TLATNCAX4M (CK)                         1
+MX2X2M (B)                              1
+MX2X6M (A)                              1
+-----------------------------------------------
+
+
+
+** Subtree Detail
+*DEPTH 0 Input_Pin: (EMPTY) Output_Pin: (REF_CLK) Cell: (EMPTY) Net: (REF_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 1 Input_Pin: (U40/A) Output_Pin: (U40/Y) Cell: (MX2X6M) Net: (CLK_M_REF) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 272
+          Nr. of     Rising  Sync Pins  : 272
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 2
+*DEPTH 2 Input_Pin: (U44/B) Output_Pin: (U44/Y) Cell: (MX2X2M) Net: (ALU_CLK_M) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 9
+          Nr. of     Rising  Sync Pins  : 9
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (D10_CLK_GATE/U0/CK) Output_Pin: (D10_CLK_GATE/U0/ECK) Cell: (TLATNCAX4M) Net: (GATED_CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 3 Input_Pin: (U44/A) Output_Pin: (U44/Y) Cell: (MX2X2M) Net: (ALU_CLK_M) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Total Sync Pins        : 9
+          Nr. of     Rising  Sync Pins  : 9
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+***********************************************************
+
+****** Pre CTS Detail Structure for clock REF_CLK
+*DEPTH 0: REF_CLK
+ *DEPTH 1: U40(A->Y)
+  (Sync)D0_RST_SYNC_REF_CLK/sync_flop_reg[1]/CK
+  (Sync)D0_RST_SYNC_REF_CLK/sync_flop_reg[0]/CK
+  (Sync)D2_SYS_CTRL/addr_reg_reg[0]/CK
+  (Sync)D2_SYS_CTRL/CLK_EN_reg/CK
+  (Sync)D2_SYS_CTRL/addr_reg_reg[3]/CK
+  (Sync)D2_SYS_CTRL/addr_reg_reg[2]/CK
+  (Sync)D2_SYS_CTRL/addr_reg_reg[1]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[7]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[6]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[5]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[4]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[3]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[2]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[1]/CK
+  (Sync)D2_SYS_CTRL/FIFO_WrData_reg[0]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[7]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[6]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[5]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[4]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[3]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[2]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[1]/CK
+  (Sync)D2_SYS_CTRL/WrData_reg[0]/CK
+  (Sync)D2_SYS_CTRL/RdEn_reg/CK
+  (Sync)D2_SYS_CTRL/W_INC_reg/CK
+  (Sync)D2_SYS_CTRL/WrEn_reg/CK
+  (Sync)D2_SYS_CTRL/Enable_reg/CK
+  (Sync)D2_SYS_CTRL/Address_reg[3]/CK
+  (Sync)D2_SYS_CTRL/ALU_FUN_reg[1]/CK
+  (Sync)D2_SYS_CTRL/Address_reg[2]/CK
+  (Sync)D2_SYS_CTRL/current_state_reg[2]/CK
+  (Sync)D2_SYS_CTRL/Address_reg[0]/CK
+  (Sync)D2_SYS_CTRL/Address_reg[1]/CK
+  (Sync)D2_SYS_CTRL/ALU_FUN_reg[3]/CK
+  (Sync)D2_SYS_CTRL/current_state_reg[3]/CK
+  (Sync)D2_SYS_CTRL/current_state_reg[0]/CK
+  (Sync)D2_SYS_CTRL/current_state_reg[1]/CK
+  (Sync)D2_SYS_CTRL/ALU_FUN_reg[0]/CK
+  (Sync)D2_SYS_CTRL/ALU_FUN_reg[2]/CK
+  (Sync)D3_RDATA_SYNC/pulse_flop_reg/CK
+  (Sync)D3_RDATA_SYNC/sync_stages_reg[1]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[7]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[3]/CK
+  (Sync)D3_RDATA_SYNC/enable_pulse_reg/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[4]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[6]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[5]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[2]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[1]/CK
+  (Sync)D3_RDATA_SYNC/sync_bus_reg[0]/CK
+  (Sync)D3_RDATA_SYNC/sync_stages_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[1][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[0][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[5][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[4][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[7][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[6][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[3][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][7]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][6]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][5]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][4]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT0/Memory_reg[2][0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/wbin_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/wbin_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_Addr_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/wbin_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/wbin_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/FULL_reg/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_Addr_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_Addr_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_ptr_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_ptr_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_ptr_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT1/W_ptr_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_reg[0]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_FLOP_reg[3]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_FLOP_reg[2]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_FLOP_reg[1]/CK
+  (Sync)D5_ASYNC_FIFO/DUT4/SYNC_FLOP_reg[0]/CK
+  (Sync)D9_Register_File/RdData_reg[7]/CK
+  (Sync)D9_Register_File/RdData_reg[6]/CK
+  (Sync)D9_Register_File/RdData_reg[5]/CK
+  (Sync)D9_Register_File/RdData_reg[4]/CK
+  (Sync)D9_Register_File/RdData_reg[3]/CK
+  (Sync)D9_Register_File/RdData_reg[2]/CK
+  (Sync)D9_Register_File/RdData_reg[1]/CK
+  (Sync)D9_Register_File/RdData_reg[0]/CK
+  (Sync)D9_Register_File/register_reg[15][7]/CK
+  (Sync)D9_Register_File/register_reg[15][6]/CK
+  (Sync)D9_Register_File/register_reg[15][5]/CK
+  (Sync)D9_Register_File/register_reg[15][4]/CK
+  (Sync)D9_Register_File/register_reg[15][3]/CK
+  (Sync)D9_Register_File/register_reg[15][2]/CK
+  (Sync)D9_Register_File/register_reg[15][1]/CK
+  (Sync)D9_Register_File/register_reg[15][0]/CK
+  (Sync)D9_Register_File/register_reg[13][7]/CK
+  (Sync)D9_Register_File/register_reg[13][6]/CK
+  (Sync)D9_Register_File/register_reg[13][5]/CK
+  (Sync)D9_Register_File/register_reg[13][4]/CK
+  (Sync)D9_Register_File/register_reg[13][3]/CK
+  (Sync)D9_Register_File/register_reg[13][2]/CK
+  (Sync)D9_Register_File/register_reg[13][1]/CK
+  (Sync)D9_Register_File/register_reg[13][0]/CK
+  (Sync)D9_Register_File/register_reg[11][7]/CK
+  (Sync)D9_Register_File/register_reg[11][6]/CK
+  (Sync)D9_Register_File/register_reg[11][5]/CK
+  (Sync)D9_Register_File/register_reg[11][4]/CK
+  (Sync)D9_Register_File/register_reg[11][3]/CK
+  (Sync)D9_Register_File/register_reg[11][2]/CK
+  (Sync)D9_Register_File/register_reg[11][1]/CK
+  (Sync)D9_Register_File/register_reg[11][0]/CK
+  (Sync)D9_Register_File/register_reg[9][7]/CK
+  (Sync)D9_Register_File/register_reg[9][6]/CK
+  (Sync)D9_Register_File/register_reg[9][5]/CK
+  (Sync)D9_Register_File/register_reg[9][4]/CK
+  (Sync)D9_Register_File/register_reg[9][3]/CK
+  (Sync)D9_Register_File/register_reg[9][2]/CK
+  (Sync)D9_Register_File/register_reg[9][1]/CK
+  (Sync)D9_Register_File/register_reg[9][0]/CK
+  (Sync)D9_Register_File/register_reg[7][7]/CK
+  (Sync)D9_Register_File/register_reg[7][6]/CK
+  (Sync)D9_Register_File/register_reg[7][5]/CK
+  (Sync)D9_Register_File/register_reg[7][4]/CK
+  (Sync)D9_Register_File/register_reg[7][3]/CK
+  (Sync)D9_Register_File/register_reg[7][2]/CK
+  (Sync)D9_Register_File/register_reg[7][1]/CK
+  (Sync)D9_Register_File/register_reg[7][0]/CK
+  (Sync)D9_Register_File/register_reg[5][7]/CK
+  (Sync)D9_Register_File/register_reg[5][6]/CK
+  (Sync)D9_Register_File/register_reg[5][5]/CK
+  (Sync)D9_Register_File/register_reg[5][4]/CK
+  (Sync)D9_Register_File/register_reg[5][3]/CK
+  (Sync)D9_Register_File/register_reg[5][2]/CK
+  (Sync)D9_Register_File/register_reg[5][1]/CK
+  (Sync)D9_Register_File/register_reg[5][0]/CK
+  (Sync)D9_Register_File/register_reg[14][7]/CK
+  (Sync)D9_Register_File/register_reg[14][6]/CK
+  (Sync)D9_Register_File/register_reg[14][5]/CK
+  (Sync)D9_Register_File/register_reg[14][4]/CK
+  (Sync)D9_Register_File/register_reg[14][3]/CK
+  (Sync)D9_Register_File/register_reg[14][2]/CK
+  (Sync)D9_Register_File/register_reg[14][1]/CK
+  (Sync)D9_Register_File/register_reg[14][0]/CK
+  (Sync)D9_Register_File/register_reg[12][7]/CK
+  (Sync)D9_Register_File/register_reg[12][6]/CK
+  (Sync)D9_Register_File/register_reg[12][5]/CK
+  (Sync)D9_Register_File/register_reg[12][4]/CK
+  (Sync)D9_Register_File/register_reg[12][3]/CK
+  (Sync)D9_Register_File/register_reg[12][2]/CK
+  (Sync)D9_Register_File/register_reg[12][1]/CK
+  (Sync)D9_Register_File/register_reg[12][0]/CK
+  (Sync)D9_Register_File/register_reg[10][7]/CK
+  (Sync)D9_Register_File/register_reg[10][6]/CK
+  (Sync)D9_Register_File/register_reg[10][5]/CK
+  (Sync)D9_Register_File/register_reg[10][4]/CK
+  (Sync)D9_Register_File/register_reg[10][3]/CK
+  (Sync)D9_Register_File/register_reg[10][2]/CK
+  (Sync)D9_Register_File/register_reg[10][1]/CK
+  (Sync)D9_Register_File/register_reg[10][0]/CK
+  (Sync)D9_Register_File/register_reg[8][7]/CK
+  (Sync)D9_Register_File/register_reg[8][6]/CK
+  (Sync)D9_Register_File/register_reg[8][5]/CK
+  (Sync)D9_Register_File/register_reg[8][4]/CK
+  (Sync)D9_Register_File/register_reg[8][3]/CK
+  (Sync)D9_Register_File/register_reg[8][2]/CK
+  (Sync)D9_Register_File/register_reg[8][1]/CK
+  (Sync)D9_Register_File/register_reg[8][0]/CK
+  (Sync)D9_Register_File/register_reg[6][7]/CK
+  (Sync)D9_Register_File/register_reg[6][6]/CK
+  (Sync)D9_Register_File/register_reg[6][5]/CK
+  (Sync)D9_Register_File/register_reg[6][4]/CK
+  (Sync)D9_Register_File/register_reg[6][3]/CK
+  (Sync)D9_Register_File/register_reg[6][2]/CK
+  (Sync)D9_Register_File/register_reg[6][1]/CK
+  (Sync)D9_Register_File/register_reg[6][0]/CK
+  (Sync)D9_Register_File/register_reg[4][7]/CK
+  (Sync)D9_Register_File/register_reg[4][6]/CK
+  (Sync)D9_Register_File/register_reg[4][5]/CK
+  (Sync)D9_Register_File/register_reg[4][4]/CK
+  (Sync)D9_Register_File/register_reg[4][3]/CK
+  (Sync)D9_Register_File/register_reg[4][2]/CK
+  (Sync)D9_Register_File/register_reg[4][1]/CK
+  (Sync)D9_Register_File/register_reg[4][0]/CK
+  (Sync)D9_Register_File/register_reg[3][0]/CK
+  (Sync)D9_Register_File/RdData_Valid_reg/CK
+  (Sync)D9_Register_File/register_reg[3][1]/CK
+  (Sync)D9_Register_File/register_reg[3][5]/CK
+  (Sync)D9_Register_File/register_reg[3][7]/CK
+  (Sync)D9_Register_File/register_reg[3][3]/CK
+  (Sync)D9_Register_File/register_reg[3][6]/CK
+  (Sync)D9_Register_File/register_reg[3][2]/CK
+  (Sync)D9_Register_File/register_reg[3][4]/CK
+  (Sync)D9_Register_File/register_reg[2][1]/CK
+  (Sync)D9_Register_File/register_reg[2][0]/CK
+  (Sync)D9_Register_File/register_reg[0][0]/CK
+  (Sync)D9_Register_File/register_reg[0][1]/CK
+  (Sync)D9_Register_File/register_reg[0][2]/CK
+  (Sync)D9_Register_File/register_reg[2][2]/CK
+  (Sync)D9_Register_File/register_reg[0][3]/CK
+  (Sync)D9_Register_File/register_reg[2][4]/CK
+  (Sync)D9_Register_File/register_reg[2][3]/CK
+  (Sync)D9_Register_File/register_reg[2][7]/CK
+  (Sync)D9_Register_File/register_reg[2][6]/CK
+  (Sync)D9_Register_File/register_reg[2][5]/CK
+  (Sync)D9_Register_File/register_reg[0][4]/CK
+  (Sync)D9_Register_File/register_reg[0][5]/CK
+  (Sync)D9_Register_File/register_reg[0][7]/CK
+  (Sync)D9_Register_File/register_reg[0][6]/CK
+  (Sync)D9_Register_File/register_reg[1][7]/CK
+  (Sync)D9_Register_File/register_reg[1][6]/CK
+  (Sync)D9_Register_File/register_reg[1][5]/CK
+  (Sync)D9_Register_File/register_reg[1][4]/CK
+  (Sync)D9_Register_File/register_reg[1][1]/CK
+  (Sync)D9_Register_File/register_reg[1][0]/CK
+  (Sync)D9_Register_File/register_reg[1][2]/CK
+  (Sync)D9_Register_File/register_reg[1][3]/CK
+  *DEPTH 2: U44(B->Y)
+   (Sync)D11_ALU/ALU_OUT_reg[7]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[6]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[5]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[4]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[3]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[2]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[1]/CK
+   (Sync)D11_ALU/ALU_OUT_reg[0]/CK
+   (Sync)D11_ALU/OUT_VALID_reg/CK
+  *DEPTH 2: D10_CLK_GATE/U0(CK->ECK)
+   *DEPTH 3: U44(A->Y)
+    (Sync)D11_ALU/ALU_OUT_reg[7]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[6]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[5]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[4]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[3]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[2]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[1]/CK
+    (Sync)D11_ALU/ALU_OUT_reg[0]/CK
+    (Sync)D11_ALU/OUT_VALID_reg/CK

@@ -1,0 +1,91 @@
+*----------------------------------------------------------------------------------------
+*	First Encounter 08.10-p004_1 (32bit) 11/04/2008 14:34 (Linux 2.6)
+*	
+*
+* 	Date & Time:	2026-Oct-08 13:55:51 (2026-Oct-08 11:55:51 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: SYS_TOP
+*
+*	Liberty Libraries used: 
+*	        ../std_cells/libs/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.lib
+*
+*	Power Domain used: 
+*		Rail:        VDD 	Voltage:       1.08 
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: N.A.
+*
+*       Clock Gates Enable Activity: N.A.
+*
+*       Primary Input Activity: 0.200000
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile report/power.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:      0.4823      69.63%
+Total Switching Power:     0.1925      27.78%
+Total Leakage Power:      0.01788      2.582%
+Total Power:               0.6927 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                        0.3765     0.03594    0.007005      0.4195       60.56 
+Macro                                  0           0           0           0           0 
+IO                                     0           0           0           0           0 
+Combinational                     0.1058      0.1565     0.01088      0.2732       39.44 
+-----------------------------------------------------------------------------------------
+Total                             0.4823      0.1925     0.01788      0.6927         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                      1.08     0.4823      0.1925     0.01788      0.6927         100 
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+ALU_CLK                         0.001423    0.004197   4.107e-05    0.005661      0.8173 
+TX_CLK                         1.481e-05   2.423e-05   0.0001129    0.000152     0.02194 
+RX_CLK                         0.0003686   0.0006436   9.375e-05    0.001106      0.1597 
+scan_clk                         0.04514      0.1274    0.001871      0.1744       25.18 
+UART_CLK                        0.004547    0.002482   0.0008053    0.007835       1.131 
+REF_CLK                          0.03725     0.07628   0.0005576      0.1141       16.47 
+-----------------------------------------------------------------------------------------
+Total                            0.08874       0.211    0.003482      0.3032       43.78 
+-----------------------------------------------------------------------------------------
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+* 		Highest Average Power:          CLK_M_REF__L2_I1 (CLKBUFX40M): 	   0.01349 
+* 		Highest Leakage Power:             TX_CLK__L1_I0 (BUFX32M): 	 7.186e-05 
+* 		Total Cap: 	2.37141e-11 F
+* 		Total instances in design:  1971
+* 		Total instances in design with no power:     7
+*          Total instances in design with no activty:     7
+* 		Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+
