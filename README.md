@@ -20,6 +20,6 @@ This is my project from the Digital IC Design Diploma. It is a small system that
 
 RTL design, simulation, lint and CDC checks, synthesis, DFT (scan insertion), formal equivalence checking, gate-level simulation, then place and route.
 
-Note: the synthesis, DFT, Formality and GLS files are not in this repo yet because they were too big to upload in one go.
+The backend files (synthesis, DFT, Formality, gate-level simulation) are in `backend/` as zip files. The large waveform files are left out.
 
 Mariam Amr
