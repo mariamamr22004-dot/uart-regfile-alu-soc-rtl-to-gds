@@ -1,0 +1,2 @@
+waive -msg {Port coverage for top design unit 'SYS_TOP' is: '1' (25.00 %) port(s) not fully constrained}  -rule {  {Setup_port01}  }  -exact -comment {Created by ICer on 28-Sep-2026 22:27:50} 
+waive -msg {Port coverage for top design unit 'SYS_TOP' is: '1' (25.00 %) port(s) not fully constrained}  -rule {  {Setup_port01}  }  -comment {Created by ICer on 03-Oct-2026 22:43:40}  -exact 

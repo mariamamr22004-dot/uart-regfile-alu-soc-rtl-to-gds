@@ -1,0 +1,93 @@
+#!SPYGLASS_PROJECT_FILE
+#!VERSION 3.0
+#  -------------------------------------------------------------------
+#  This is a software generated project file. Manual edits to this file could be lost during the next save operation
+#  Copyright Synopsys Inc.
+#  Last Updated By: SpyGlass SpyGlass_vL-2016.06
+#  Last Updated On Sat Oct  3 23:37:32 2026
+#
+#  -------------------------------------------------------------------
+
+##Data Import Section
+
+read_file -type verilog ../RTL/ALU/ALU.v
+read_file -type verilog ../RTL/UART_TOP/UART_RX/UART_RX_TOP.v
+read_file -type verilog ../RTL/UART_TOP/UART_RX/data_sampling.v
+read_file -type verilog ../RTL/UART_TOP/UART_RX/deserializer.v
+read_file -type verilog ../RTL/UART_TOP/UART_RX/edge_bit_counter.v
+read_file -type verilog ../RTL/UART_TOP/UART_RX/parity_check.v
+read_file -type verilog ../RTL/UART_TOP/UART_RX/rx_FSM.sv
+read_file -type verilog ../RTL/UART_TOP/UART_RX/start_check.v
+read_file -type verilog ../RTL/UART_TOP/UART_RX/stop_check.v
+read_file -type verilog ../RTL/UART_TOP/UART_TX/FSM.sv
+read_file -type verilog ../RTL/UART_TOP/UART_TX/mux.v
+read_file -type verilog ../RTL/UART_TOP/UART_TX/parity_Calc.v
+read_file -type verilog ../RTL/UART_TOP/UART_TX/serializer.v
+read_file -type verilog ../RTL/UART_TOP/UART_TX/UART_TX_TOP.v
+read_file -type verilog ../RTL/UART_TOP/UART_TOP.v
+read_file -type verilog ../RTL/ASYNC_FIFO/ASYNC_FIFO_TOP.v
+read_file -type verilog ../RTL/ASYNC_FIFO/DF_SYNC.v
+read_file -type verilog ../RTL/ASYNC_FIFO/FIFO_MEM_CNTRL.v
+read_file -type verilog ../RTL/ASYNC_FIFO/FIFO_RD.v
+read_file -type verilog ../RTL/ASYNC_FIFO/FIFO_WR.v
+read_file -type verilog ../RTL/Clock_Divider/ClkDiv.v
+read_file -type verilog ../RTL/Clock_Gating/Clock_Gate.v
+read_file -type verilog ../RTL/DATA_SYNC/DATA_SYNC.v
+read_file -type verilog ../RTL/PULSE_GEN/PULSE_GEN.v
+read_file -type verilog ../RTL/RegFile/regfile.v
+read_file -type verilog ../RTL/RST_SYNC/RST_SYNC.v
+read_file -type verilog ../RTL/SYS_CTRL/SYS_CTRL.sv
+read_file -type verilog ../RTL/SYS_CTRL/SYS_TOP.v
+read_file -type sgdc System.sgdc
+
+##Common Options Section
+
+set_option projectwdir .
+set_option language_mode mixed
+set_option designread_enable_synthesis yes
+set_option designread_disable_flatten no
+set_option enableSV yes
+set_option active_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+
+
+##Goal Setup Section
+
+current_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+set_parameter enable_generated_clocks yes
+
+
+current_goal lint/lint_rtl -alltop
+read_file -type awl ./spyglass-1/lint/lint_rtl/spyglass-1_waiver_file.awl
+set_goal_option default_waiver_file ./spyglass-1/lint/lint_rtl/spyglass-1_waiver_file.awl
+
+
+current_goal cdc/cdc_setup_check -alltop
+read_file -type awl ./lint/cdc/cdc_setup_check/lint_waiver_file.awl
+set_goal_option sdc2sgdc yes
+set_goal_option default_waiver_file ./lint/cdc/cdc_setup_check/lint_waiver_file.awl
+
+
+current_goal cdc/clock_reset_integrity -alltop
+read_file -type awl ./lint/cdc/clock_reset_integrity/lint_waiver_file.awl
+set_goal_option default_waiver_file ./lint/cdc/clock_reset_integrity/lint_waiver_file.awl
+
+
+current_goal cdc/cdc_verify_struct -alltop
+read_file -type awl ./lint/cdc/cdc_verify_struct/lint_waiver_file.awl
+set_goal_option default_waiver_file ./lint/cdc/cdc_verify_struct/lint_waiver_file.awl
+
+
+current_goal cdc/cdc_verify -alltop
+read_file -type awl ./lint/cdc/cdc_verify/lint_waiver_file.awl
+set_goal_option default_waiver_file ./lint/cdc/cdc_verify/lint_waiver_file.awl
+
+
+current_goal cdc/cdc_abstract -alltop
+read_file -type awl ./lint/cdc/cdc_abstract/lint_waiver_file.awl
+set_goal_option default_waiver_file ./lint/cdc/cdc_abstract/lint_waiver_file.awl
+
+
+current_goal rdc/rdc_verify_struct -alltop
+read_file -type awl ./lint/rdc/rdc_verify_struct/lint_waiver_file.awl
+set_goal_option default_waiver_file ./lint/rdc/rdc_verify_struct/lint_waiver_file.awl
+

@@ -1,0 +1,2 @@
+waive -msg {Design cycles for clocks 'SYS_TOP.GATED_CLK,SYS_TOP.RX_CLK,SYS_TOP.TX_CLK,SYS_TOP.UART_CLK,SYS_TOP.REF_CLK' exceeds the threshold. Refer file: './lint/cdc/cdc_verify/spyglass_reports/clock-reset/Ac_clockperiod03.csv' for details}  -rule {  {Ac_clockperiod03}  }  -exact -comment {Created by ICer on 29-Sep-2026 02:31:09} 
+waive -msg {Port coverage for top design unit 'SYS_TOP' is: '1' (25.00 %) port(s) not fully constrained}  -rule {  {Setup_port01}  }  -comment {Created by ICer on 03-Oct-2026 23:29:46}  -exact 

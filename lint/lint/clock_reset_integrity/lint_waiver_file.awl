@@ -1,0 +1,4 @@
+
+# waive -msg {Recommended edge (positive) of clock 'SYS_TOP.REF_CLK' not used}  -rule {  {Clock_check04}  }  -exact -comment {Created by ICer on 28-Sep-2026 06:10:16} 
+waive -msg {Recommended edge (positive) of clock 'SYS_TOP.REF_CLK' not used}  -rule {  {Clock_check04}  }  -comment {Created by ICer on 28-Sep-2026 22:25:11 as i use it is CLK_GATE so i use negedge CLK}  -exact 
+waive -msg {Recommended edge (positive) of clock 'SYS_TOP.REF_CLK' not used}  -rule {  {Clock_check04}  }  -comment {Created by ICer on 28-Sep-2026 22:25:11 as i use it is CLK_GATE so i use negedge CLK}  -exact 
